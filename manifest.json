@@ -1,7 +1,7 @@
 {
   "name": "DoloYa",
   "short_name": "DoloYa",
-  "start_url": "/inicio.html",
+  "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#E30613",
