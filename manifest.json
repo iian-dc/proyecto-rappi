@@ -1,14 +1,16 @@
 {
   "name": "DoloYa",
   "short_name": "DoloYa",
+  "id": "/index.html",
   "description": "DoloYa - Pide y gana",
   "start_url": "/index.html",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#000000",
+  "theme_color": "#C8102E",
   "lang": "es",
+  "categories": ["food", "shopping"],
   "icons": [
     {
       "src": "/icono-192x192.png",
@@ -18,9 +20,9 @@
     },
     {
       "src": "/icono-192x192.png",
-      "sizes": "512x512",
+      "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "maskable"
     },
     {
       "src": "/icono192.png",
